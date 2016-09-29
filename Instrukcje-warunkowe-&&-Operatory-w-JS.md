@@ -74,5 +74,37 @@ suma += 5;
 ```
 Jaki liczba znajdzie się w zmiennej suma? Nie wiecie, naprawdę? To sprawdźcie sami. Otwieramy konsolę i patrzymy :) 
 
+## else if
+
+Poznaliśmy już dwie kosntrukcje (if..., if..else...). Czas na kolejną "else if". Umożliwia nam sprawdzenie kilku warunków (jeden po drugim- kolejność ma znaczenie!). Rozbudujmy nasz pierwszy warunek o inne możliwości:
+
+```js
+var mojaSrednia = 5;
+
+if(mojaSrednia >= 5){
+   alert('Super, masz świetną pracę!');
+} else if(mojaSrednia > 4 && mojaSrednia < 5) {
+   alert('No dobrze, przyjmiemy Cię na płatny staż!');
+} {
+   alert('Dla nierobów nie mamy pracy, do roboty leniu!'
+}
+```  
+
+## zapis skrócony
+
+Jak wiemy dobrze, ludzie są lenniwi (a w szczególności programiści :P). Czym krócej tym lepiej, dlatego powstała wersja skrócona instrukcji if...else.. 
+
+```js
+(wyrażenie) ? zwróć_jeżeli_wyrażenie_true : zwróć_jeżeli_wyrażenie_false
+``` 
+
+Czyli nasz pierwszy warunek wygląda tak:
+
+```js
+var mojaSrednia = 5;
+var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!') : 'Dla nierobów nie mamy pracy, do roboty leniu!'
+``` 
+Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje. Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
+
 ## Zadania
 * 
