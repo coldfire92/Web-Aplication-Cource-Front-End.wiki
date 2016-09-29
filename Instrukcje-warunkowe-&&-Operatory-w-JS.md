@@ -2,7 +2,7 @@
 
 Instrukcje warunkowe są podstawową konstrukcją prawie każdego języka programowania. Pozwalają one sterować naszym programem. Tak, to wy jesteście panem i władcą swojego kawałka kodu, korzystajcie z tej władzy mądrze. Hmm, czyli jak? Pisząc przemyślane instrukcje warunkowe.
 
-## if
+## If
 
 Magiczne słowo if, które bardzo często używane jest w rzeczywistości:
 
@@ -22,7 +22,7 @@ if(mojaSrednia >= 5){
 ```
 
 Po słowie kluczowym if (Tak, tak- już powinniście wiedzieć co to znaczy słowo kluczowe, a jeśli nie, zobaczcie 
-[tutaj](https://pl.wikipedia.org/wiki/S%C5%82owo_kluczowe_(informatyka))) występuje warunek (jeśli nie zostanie spełniony, uruchamiają się instrukcję zawarte bloku **else**. Ale jak napisać dobry warunek? Hmm, potrzebujemy do tego operatorów. Tak, tak, znacie je z matematyki (nie uciekniecie przed nią, matematyka jest wszędzie :) ). W równaniu 2+3=5, "+" oraz "=" to właśnie operatory.
+[tutaj](https://pl.wikipedia.org/wiki/S%C5%82owo_kluczowe_(informatyka))) występuje warunek oraz instrukcje, które są wykonywane gdy warunek zwróci prawdę (jeśli nie zostanie spełniony, uruchamiają się instrukcje zawarte bloku **else**). Ale pewnie zapytacie jak napisać warunek? Hmm, potrzebujemy do tego operatorów. Tak, tak, znacie je z matematyki (nie uciekniecie przed nią, matematyka jest wszędzie :) ). W równaniu 2+3=5, "+" oraz "=" to właśnie operatory.
 
 Na wielu stronach znajdziecie tabelki z operatorami. Ooo, np. [tutaj](http://kursjs.pl/kurs/super-podstawy/operatory.php). Nie będę pokazywał, że potrafię korzystać z kombinacji klawiszy CTR+C i CTR+V- a potrafię, wierzcie mi). Przedstawię tylko listę operatorów, które ze swojego doświadczenia używam najczęściej (w kontekście instrukcji warunkowych- następne będziemy poznawać sukcesywnie).
 
@@ -62,7 +62,15 @@ if(5 >= 5){
 
 ### Operatory logiczne
 
-Tutaj zaczyna się prawdziwa zabawa, warunki logiczne pozwalają łączyć kilka warunków w jeden. Działa to wszystko na algebrze Boole`a ([dla ciekawych](https://pl.wikipedia.org/wiki/Algebra_Boole%E2%80%99a)). Wprowadza ważne słowa **i** (&&), **lub**(||) oraz zaprzeczenie jakiemuś warunkowi (!). 
+Tutaj zaczyna się prawdziwa zabawa, warunki logiczne pozwalają łączyć kilka warunków w jeden. Działa to wszystko na algebrze Boole`a ([dla ciekawych](https://pl.wikipedia.org/wiki/Algebra_Boole%E2%80%99a)). Wprowadza ważne słowa **i**(&&), **lub**(||) oraz zaprzeczenie jakiemuś warunkowi(!). Zobaczcie prosty przykład:
+
+```js
+var zmienna = 3;
+// zmienna jest większa od dwóch i jest mniejsza od 4
+if(zmienna > 2 && zmienna < 4) {
+   alert('Nieźle, widzę że wiesz co robisz');
+}
+```
 
 ### Operatory przypisania
 
@@ -72,11 +80,11 @@ Pamiętacie ostatnią lekcję? Tworzyliśmy na niej zmienne. Oprócz podstawoweg
 var suma = 5;
 suma += 5;
 ```
-Jaki liczba znajdzie się w zmiennej suma? Nie wiecie, naprawdę? To sprawdźcie sami. Otwieramy konsolę i patrzymy :) 
+Jaki liczba znajdzie się w zmiennej suma? Nie wiecie, naprawdę? To sprawdźcie sami. Otwieramy konsolę w inspektorze i przepisujemy (przepisujemy, nie kopiujemy) :) 
 
-## else if
+## Else if
 
-Poznaliśmy już dwie kosntrukcje (if..., if..else...). Czas na kolejną "else if". Umożliwia nam sprawdzenie kilku warunków (jeden po drugim- kolejność ma znaczenie!). Rozbudujmy nasz pierwszy warunek o inne możliwości:
+Poznaliśmy już dwie konstrukcje (if..., if..else...). Czas na kolejną- "else if". Umożliwia nam sprawdzenie kilku warunków (jeden po drugim- kolejność ma znaczenie!). Rozbudujmy nasz pierwszy warunek o inne możliwości:
 
 ```js
 var mojaSrednia = 5;
@@ -90,9 +98,9 @@ if(mojaSrednia >= 5){
 }
 ```  
 
-## zapis skrócony
+## Zapis skrócony
 
-Jak wiemy dobrze, ludzie są lenniwi (a w szczególności programiści :P). Czym krócej tym lepiej, dlatego powstała wersja skrócona instrukcji if...else.. 
+Jak wiemy dobrze, ludzie są leniwi (a w szczególności programiści :P). Czym krócej tym lepiej, dlatego powstała wersja skrócona instrukcji if...else.. 
 
 ```js
 (wyrażenie) ? zwróć_jeżeli_wyrażenie_true : zwróć_jeżeli_wyrażenie_false
@@ -102,9 +110,11 @@ Czyli nasz pierwszy warunek wygląda tak:
 
 ```js
 var mojaSrednia = 5;
-var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!') : 'Dla nierobów nie mamy pracy, do roboty leniu!'
+var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!' : 'Dla nierobów nie mamy pracy, do roboty leniu!'
 ``` 
-Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje (to nie błąd,specjalnie użyłem stwierdzenia typu "masło maślane)". Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
+Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje (to nie błąd, specjalnie użyłem stwierdzenia typu "masło maślane)". Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
+
+## Instrukcja 
 
 ## Zadania
 Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez użytkownika przy pomocy okna prompt. (Pamiętaj aby użyć funkcji parseInt w przypadku operacji liczbowych). 
@@ -112,19 +122,20 @@ Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez u
 Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub document.write().
 
 **Napisz program który:**
-1. w zależności od języka ('en','pl','es'), wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę'.
-2. tłumaczy polskie oceny na angielskie ('A', 'B', 'C', 'D', 'F'). Polska ocena którą chcemy przetłumaczyć znajduje się w zmiennej.
-3. sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat)
-4. sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero
-5. sprawdza, czy liczba zawarta w zmiennej jest parzysta
-6. wyświetla największą liczbę wśród zbioru 3 liczb (przypisanych do zmiennych)
-7. sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc, dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
-8. (instrukcja switch...case) pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela)
-9. (instrukcja switch...case) wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów:
+1. w zależności od języka ('en','pl','es') wprowadzonego przez użytkownika, wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę',
+2. tłumaczy "polską ocenę" wprowadzoną przez użytkownika na system angielski ('A', 'B', 'C', 'D', 'F'),
+3. sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat),
+4. sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero,
+5. sprawdza, czy liczba zawarta w zmiennej jest parzysta,
+6. wyświetla największą liczbę wśród zbioru 3 liczb,
+7. sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc i dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
+8. pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela). Użyj instrukcji switch..case.
+9. wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów (użyj instrukcji switch case):
    * 90% - 100% - ocena bardzo dobra
    * 80% -89% - ocena dobra
    * 70 - 79% - ocena dostateczna
    * 60% - 69% - ocena dopuszczająca
    * 0% - 59% - ocena niedostateczna
+
 
 
