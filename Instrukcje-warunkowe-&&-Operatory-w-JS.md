@@ -21,7 +21,7 @@ if(mojaSrednia >= 5){
 
 ```
 
-Po słowie kluczowym if (tak, tak, już powinniście wiedzieć co to znaczy słowo kluczowe, a jeśli nie, zobaczcie 
+Po słowie kluczowym if (Tak, tak- już powinniście wiedzieć co to znaczy słowo kluczowe, a jeśli nie, zobaczcie 
 [https://pl.wikipedia.org/wiki/S%C5%82owo_kluczowe_(informatyka)](tutaj)) występuje warunek (jeśli nie zostanie spełniony, uruchamiają się instrukcję zawarte bloku **else**. Ale jak napisać dobry warunek? Hmm, potrzebujemy do tego operatorów. Tak, tak, znacie je z matematyki (nie uciekniecie przed nią, matematyka jest wszędzie :) ). W równaniu 2+3=5, "+" oraz "=" to właśnie operatory.
 
 Na wielu stronach znajdziecie tabelki z operatorami. Ooo, np. [tutaj](http://kursjs.pl/kurs/super-podstawy/operatory.php). Nie będę pokazywał, że potrafię korzystać z kombinacji klawiszy CTR+C i CTR+V- a potrafię, wierzcie mi). Przedstawię tylko listę operatorów, które ze swojego doświadczenia używam najczęściej (w kontekście instrukcji warunkowych- następne będziemy poznawać sukcesywnie).
