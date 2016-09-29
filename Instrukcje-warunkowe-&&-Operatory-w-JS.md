@@ -107,15 +107,24 @@ var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!') : 'Dla nierob
 Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje (to nie błąd,specjalnie użyłem stwierdzenia typu "masło maślane)". Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
 
 ## Zadania
-Wszystkie wartości początkowe (język, wiek ucznia...) przypisane są do zmiennej (lub zmiennych). Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub document.write(). Napisz program który:
-* w zależności od języka ('en','pl','es'), wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę'.
-* tłumaczy polskie oceny na angielskie ('A', 'B', 'C', 'D', 'F'). Polska ocena którą chcemy przetłumaczyć znajduje się w zmiennej.
-* sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Wiek ucznia znajduje się w zmiennej.
-* sprawdza, czy liczba zawarta w zmiennej jest parzysta.
-* wyświetla największą liczbę wśród zbioru 3 liczb (przypisanych do zmiennych)
-* sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero
-* sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz miesiąc pomiędzy 1-12 (Wskazówka, użyj do tego 3 zmiennych do których przypiszesz rok, dzień, miesiąc). Oczywiście jest to bardzo uroszczony walidator, który pokaże, że 30 lutego to poprawna data :)
-* wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów:
-   * ass
-   * asd
+Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez użytkownika przy pomocy okna prompt. (Pamiętaj aby użyć funkcji parseInt w przypadku operacji liczbowych). 
+
+Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub document.write().
+
+**Napisz program który:**
+1. w zależności od języka ('en','pl','es'), wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę'.
+2. tłumaczy polskie oceny na angielskie ('A', 'B', 'C', 'D', 'F'). Polska ocena którą chcemy przetłumaczyć znajduje się w zmiennej.
+3. sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat)
+4. sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero
+5. sprawdza, czy liczba zawarta w zmiennej jest parzysta
+6. wyświetla największą liczbę wśród zbioru 3 liczb (przypisanych do zmiennych)
+7. sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc, dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
+8. (instrukcja switch...case) pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela)
+9. (instrukcja switch...case) wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów:
+   * 90% - 100% - ocena bardzo dobra
+   * 80% -89% - ocena dobra
+   * 70 - 79% - ocena dostateczna
+   * 60% - 69% - ocena dopuszczająca
+   * 0% - 59% - ocena niedostateczna
+
 
