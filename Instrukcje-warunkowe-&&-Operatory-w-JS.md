@@ -113,6 +113,36 @@ var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!' : 'Dla nierob�
 ``` 
 Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje (to nie błąd, specjalnie użyłem stwierdzenia typu "masło maślane)". Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
 
+## Instrukcja switch..case
+
+Instrukcja switch..case pozwala nam w bardziej przejrzysty sposób zapisywać rozbudowane (i nie tylko) instrukcje else if. Koniec promocji, zobaczmy z czym to się je:
+
+```js
+var pokemon = 'pikachu'
+
+switch (pokemon) {
+   case 'pikachu': alert('Wow, wymiatasz :)'); break;
+   case 'bulbasaur': alert('A wiesz, że to trawiasty pokemon!'; break;
+   default: alert('Nie znam tego pokemona :)');
+}
+
+```
+
+Każdy przypadek kończy się słowem **break**, która kończy wykonywanie instrukcji switch. Jeżeli pominiemy to słowo, wtedy nawet przy pomyślnym przyrównaniu zostaną wykonane kolejne sprawdzenia, co często może powodować błędy. Dodatkowo instrukcja switch ma specjalny przypadek **default** który będzie wybierany, gdy wszystkie inne przypadki będą błędne.
+
+Powyższa konstrukcja jest równoznaczna z:
+
+```js
+var pokemon = 'pikachu'
+if(pokemon == 'pikachu') {
+  alert('Wow, wymiatasz :)');
+} else if(pokemon == 'bulbasaur') {
+  alert('A wiesz, że to trawiasty pokemon!');
+} else {
+   alert('Nie znam tego pokemona :)');
+}
+```
+
 ## Zadania
 Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez użytkownika przy pomocy okna prompt. (Pamiętaj aby użyć funkcji parseInt w przypadku operacji liczbowych). 
 
@@ -133,6 +163,3 @@ Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub documen
    * 70 - 79% - ocena dostateczna
    * 60% - 69% - ocena dopuszczająca
    * 0% - 59% - ocena niedostateczna
-
-
-
