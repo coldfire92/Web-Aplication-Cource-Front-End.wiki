@@ -5,7 +5,7 @@ Instrukcje warunkowe są podstawową konstrukcją prawie każdego języka progra
 
 Magiczne słowo if, które bardzo często używane jest w rzeczywistości:
 
- > "jeśli będziesz miał same piątki w szkole, to będzie miał dobrą pracę"
+ > "jeśli będziesz miał same piątki w szkole, to będziesz miał dobrą pracę"
 
 oczywiście z głównym naciskiem na przedmioty zawodowe ;). Jak takie zdanie wyglądało by w języku java script? A no tak:
 1. 
