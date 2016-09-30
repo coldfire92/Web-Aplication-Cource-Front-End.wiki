@@ -123,7 +123,7 @@ Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub documen
 * tłumaczy "polską ocenę" wprowadzoną przez użytkownika na system angielski ('A', 'B', 'C', 'D', 'F'),
 * sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat),
 * sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero,
-* sprawdza, czy liczba zawarta w zmiennej jest parzysta,
+* sprawdza, czy liczba parzysta,
 * wyświetla największą liczbę wśród zbioru 3 liczb,
 * sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc i dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
 * pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela). Użyj instrukcji switch..case.
