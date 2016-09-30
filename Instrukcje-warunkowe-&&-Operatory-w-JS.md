@@ -139,7 +139,7 @@ if(pokemon == 'pikachu') {
 } else if(pokemon == 'bulbasaur') {
   alert('A wiesz, że to trawiasty pokemon!');
 } else {
-   alert('Nie znam tego pokemona :)');
+  alert('Nie znam tego pokemona :)');
 }
 ```
 
