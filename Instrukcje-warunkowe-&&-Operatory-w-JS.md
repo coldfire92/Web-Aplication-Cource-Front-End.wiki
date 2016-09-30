@@ -113,8 +113,6 @@ var result = (mojaSrednia >= 5) ? 'Super, masz świetną pracę!' : 'Dla nierob�
 ``` 
 Jak pewnie zauważyłeś, skrócona forma ma jedną wadę, może wykonywać tylko skrócone instrukcje (to nie błąd, specjalnie użyłem stwierdzenia typu "masło maślane)". Najczęściej służy do zwracania jakieś wartości i zapisywania jej do zmiennej (ale nie zawsze).
 
-## Instrukcja 
-
 ## Zadania
 Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez użytkownika przy pomocy okna prompt. (Pamiętaj aby użyć funkcji parseInt w przypadku operacji liczbowych). 
 
