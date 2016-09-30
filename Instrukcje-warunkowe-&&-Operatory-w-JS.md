@@ -1,6 +1,6 @@
 # Instrukcje warunkowe
 
-Instrukcje warunkowe są podstawową konstrukcją prawie każdego języka programowania. Pozwalają one sterować naszym programem. Tak, to wy jesteście panem i władcą swojego kawałka kodu, korzystajcie z tej władzy mądrze. Hmm, czyli jak? Pisząc przemyślane instrukcje warunkowe.
+1. Instrukcje warunkowe są podstawową konstrukcją prawie każdego języka programowania. Pozwalają one sterować naszym programem. Tak, to wy jesteście panem i władcą swojego kawałka kodu, korzystajcie z tej władzy mądrze. Hmm, czyli jak? Pisząc przemyślane instrukcje warunkowe.
 
 ## If
 
@@ -9,7 +9,7 @@ Magiczne słowo if, które bardzo często używane jest w rzeczywistości:
  > "jeśli będziesz miał same piątki w szkole, to będzie miał dobrą pracę"
 
 oczywiście z głównym naciskiem na przedmioty zawodowe ;). Jak takie zdanie wyglądało by w języku java script? A no tak:
-
+1. 
 ```js
 var mojaSrednia = 5;
 
@@ -122,15 +122,15 @@ Wszystkie wartości początkowe (język, wiek ucznia...) wprowadzone są przez u
 Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub document.write().
 
 **Napisz program który:**
-1. w zależności od języka ('en','pl','es') wprowadzonego przez użytkownika, wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę',
-2. tłumaczy "polską ocenę" wprowadzoną przez użytkownika na system angielski ('A', 'B', 'C', 'D', 'F'),
-3. sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat),
-4. sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero,
-5. sprawdza, czy liczba zawarta w zmiennej jest parzysta,
-6. wyświetla największą liczbę wśród zbioru 3 liczb,
-7. sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc i dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
-8. pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela). Użyj instrukcji switch..case.
-9. wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów (użyj instrukcji switch case):
+* w zależności od języka ('en','pl','es') wprowadzonego przez użytkownika, wyświetli tekst przywitania w danych języku ('Hello', 'Witaj', 'Hola'). W przypadku nieprawidłowego języka, wyświetl tekst 'Nie znam twojego języka, jeszcze się uczę',
+* tłumaczy "polską ocenę" wprowadzoną przez użytkownika na system angielski ('A', 'B', 'C', 'D', 'F'),
+* sprawdza, czy dany uczeń uczy się jeszcze w technikum, czy już nie. Użytkownik podaje swój wiek (przyjmijmy że uczeń technikum może mieć 16-20 lat),
+* sprawdza, czy podana liczba jest dodatnia, ujemna, czy równa zero,
+* sprawdza, czy liczba zawarta w zmiennej jest parzysta,
+* wyświetla największą liczbę wśród zbioru 3 liczb,
+* sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc i dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
+* pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela). Użyj instrukcji switch..case.
+* wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów (użyj instrukcji switch case):
    * 90% - 100% - ocena bardzo dobra
    * 80% -89% - ocena dobra
    * 70 - 79% - ocena dostateczna
