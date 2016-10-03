@@ -157,7 +157,7 @@ Wyświetlić wynik można przy pomocy funkcji alert(), console.log() lub documen
 * wyświetla największą liczbę wśród zbioru 3 liczb,
 * sprawdza czy podana data urodzenia jest prawidłowa, czyli czy rok jest pomiędzy 1920 a 2000, dzień pomiędzy 28 a 31, oraz czy miesiąc jest pomiędzy 1-12 (Wskazówka. Poproś użytkownika aby osobno podał rok, miesiąc i dzień). Oczywiście jest to bardzo uroszczony walidator, który stwierdzi, że 30 lutego to poprawna data :)
 * pokazuje, czy dany dzień tygodnia jest dniem roboczym czy nie (oznacz dni tygodnia cyframi od 1 (poniedziałek) do 7 (niedziela). Użyj instrukcji switch..case.
-* wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów (użyj instrukcji switch case):
+* wyświetla uczniowi jego ocenę, w zależności od zdobytych procentów:
    * 90% - 100% - ocena bardzo dobra
    * 80% -89% - ocena dobra
    * 70 - 79% - ocena dostateczna
