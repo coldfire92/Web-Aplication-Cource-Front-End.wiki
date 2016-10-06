@@ -17,10 +17,10 @@ Stwórz program, który:
   * 32, 16, 8, 4, 2.
 * wyświetli w konsoli średnią arytmetyczną liczba całkowitych z przedziału od 1 do liczby podanej przez użytkownika.
 * będzie prosił o kod dostępu dopóki nie dostanie poprawnego (hasło). Gdy go otrzyma wyświetli w konsoli napis "Dostęp przyznany!". 
-* Wczytuje po kolei liczby aż do momentu, gdy ich suma przekroczy wartość 100. Podaj ilość liczb oraz ich sumę.
-* Wyznaczy silnię liczby n. Liczba n wczytana przez użytkownika. Uwaga, ogranicz liczbę n wpisaną przez użytkownika do 10 (w razie wpisanej większej, wyświetl okienko alert z błędem). 
-* Dla dwóch dowolnych liczb naturalnych a i b, wyświetli a^b (a do potęgi b). Użyj pętli.
-* Drukuje w konsoli wzory. Wysokość i szerokość prostokąta wczytujemy z klawiatury.
+* wczytuje po kolei liczby aż do momentu, gdy ich suma przekroczy wartość 100. Podaj ilość liczb oraz ich sumę.
+* wyznaczy silnię liczby n. Liczba n wczytana przez użytkownika. Uwaga, ogranicz liczbę n wpisaną przez użytkownika do 10 (w razie wpisanej większej, wyświetl okienko alert z błędem). 
+* dla dwóch dowolnych liczb naturalnych a i b, wyświetli a^b (a do potęgi b). Użyj pętli.
+* drukuje w konsoli wzory. Wysokość i szerokość prostokąta wczytujemy z klawiatury.
 
 ```
 OOOOO
