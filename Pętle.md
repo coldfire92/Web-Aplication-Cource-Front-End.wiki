@@ -18,7 +18,40 @@ Stwórz program, który:
 * Wczytuje po kolei liczby aż do momentu, gdy ich suma przekroczy wartość 100. Podaj ilość liczb oraz ich sumę.
 * Wyznaczy silnię liczby n. Liczba n wczytana przez użytkownika. Uwaga, ogranicz liczbę n wpisaną przez użytkownika do 10 (w razie wpisanej większej, wyświetl okienko alert z błędem). 
 * Dla dwóch dowolnych liczb naturalnych a i b, wyświetli a^b (a do potęgi b). Użyj pętli.
-* drukujący w konsoli prostokąt z literek X. Wysokość i szerokość prostokąta wczytujemy z klawiatury:
+* Drukujący w konsoli wzory. Wysokość i szerokość prostokąta wczytujemy z klawiatury:
+
+```
+OOOOO
+OOOOO
+OOOOO
+OOOOO
+OOOOO
+```
+
+```
+O
+OO
+OOO
+OOOO
+OOOOO
+```
+
+```	
+OOOOO
+ OOOO
+  OOO
+   OO
+    O
+```
+
+```
+O
+ O
+  O
+   O
+    O
+```
+
 ``` 
 XXXXXXXXXX 
 X        X
