@@ -13,7 +13,7 @@
 * Dodaj losową liczbę na początek i na koniec uprzednio zdefiniowanej tablicy.
 * Stwórz drugą tablicę 30 elementową. Wypełnij ją liczbami, każdy kolejny element jest o 10 większy od poprzedniego (zaczynając od 0)
 * Połącz 2 tablice w jedną.
-* Stwórz funkcje, która jako argument przyjmuje wcześniej stworzoną tablicę (połączoną) i:
+* Stwórz funkcje, która jako argument przyjmuje wcześniej stworzoną tablicę (połączoną) która:
    * zwraca największy element w tablicy (max),
    * zwraca najmniejszy element w tablicy (min),
    * zwraca malejąco posortowaną tablicę (sortDesc),
