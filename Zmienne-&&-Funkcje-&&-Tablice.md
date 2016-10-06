@@ -9,10 +9,16 @@
 
 ## Zadania
 
-* Stwórz tablice, wypełnij ją losowymi liczbami (pozwól użytkownikowi wpisać ilość losowych liczb, oraz przedział w jakich będziesz losować). Wyświetl tablicę w konsoli przy użyciu pętli for oraz metody forEach().
+* Napisz funkcję 'suma' wyznaczającą sumę dwóch liczb całkowitych.
+* Napisz funkcję która zwraca liczbę większą (przekazujemy do funkcji dwie liczby)
+* Napisz funkcję wrozkaJanina, która przyjmuje 4 elementy (iloscDzieci, imiePartnera, lokalizacja, zawod). Zwraca zdanie 'Będziesz pracował w X jako Y, poślubisz Z i będziesz miał(a) 4 dzieci'.
+* Napisz funkcję zwracającą zdanie 'Masz X lat'. Przyjmuje ona dwa argumenty, aktualny rok oraz rok urodzenia.
+  * zmień funkcję tak, aby nie podawać aktualnego roku
+  * napisz pętle, która wykona funkcję 10 razy z wylosowaną datą urodzenia z przedziału (1940,2000)
+* Stwórz tablice, wypełnij ją losowymi liczbami (pozwól użytkownikowi wpisać ilość losowanych liczb, oraz przedział w jakich będziesz losować). Wyświetl tablicę w konsoli przy użyciu pętli for oraz metody forEach().
 * Dodaj losową liczbę na początek i na koniec uprzednio zdefiniowanej tablicy.
-* Stwórz drugą tablicę 30 elementową. Wypełnij ją liczbami, każdy kolejny element jest o 10 większy od poprzedniego (zaczynając od 0)
-* Połącz 2 tablice w jedną.
+* Stwórz drugą tablicę 30 elementową. Wypełnij ją liczbami, każdy kolejny element jest o 10 większy od poprzedniego (zaczynając od 0).
+* Połącz 2 tablice w jedną (uprzednio stworzone).
 * Stwórz funkcje, która jako argument przyjmuje wcześniej stworzoną tablicę (połączoną) która:
    * zwraca największy element w tablicy (max),
    * zwraca najmniejszy element w tablicy (min),
