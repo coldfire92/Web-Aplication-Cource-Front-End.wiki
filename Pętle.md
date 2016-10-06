@@ -9,7 +9,7 @@
 Stwórz program, który:
 
 * wypisze w konsoli z przedziału od 2 do 100 (pętlami for, do..while, while..):
-  * liczby
+  * wszystkie liczby
   * liczby większe od 50 i mniejsze od 59
   * liczby parzyste
 * wypiszę w konsoli liczby (pętlami for, do..while, while..):
