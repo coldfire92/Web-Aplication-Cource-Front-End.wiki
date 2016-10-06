@@ -5,6 +5,7 @@
 * [Kurs JavaScript (Tablice)](http://kursjs.pl/kurs/super-podstawy/tablice.php)
 * [Kurs JaveScript (microsoft)](https://msdn.microsoft.com/pl-pl/library/kurs-javascript--tablice.aspx)
 * [Video](https://www.youtube.com/watch?v=PC4Q3WP_eR4)
+* [Metody obiektu Array (en)](http://www.w3schools.com/js/js_array_methods.asp)
 
 ## Zadania
 
