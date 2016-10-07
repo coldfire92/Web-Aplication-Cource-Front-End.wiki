@@ -19,7 +19,7 @@
 
 * Napisz funkcję 'suma' wyznaczającą sumę dwóch liczb całkowitych.
 * Napisz funkcję która zwraca liczbę większą (przekazujemy do funkcji dwie liczby)
-* Napisz funkcję wrozkaJanina, która przyjmuje 4 elementy (iloscDzieci, imiePartnera, lokalizacja, zawod). Zwraca zdanie 'Będziesz pracował w X jako Y, poślubisz Z i będziesz miał(a) 4 dzieci'.
+* Napisz funkcję wrozkaJanina, która przyjmuje 4 elementy (iloscDzieci, imiePartnera, lokalizacja, zawod). Zwraca zdanie 'Będziesz pracował w X jako Y, poślubisz Z i będziesz miał(a) W dzieci'.
 * Napisz funkcję zwracającą zdanie 'Masz X lat'. Przyjmuje ona dwa argumenty, aktualny rok oraz rok urodzenia.
   * zmień funkcję tak, aby nie podawać aktualnego roku
   * napisz pętle, która wywoła funkcję 10 razy z wylosowaną datą urodzenia z przedziału (1940,2000)
