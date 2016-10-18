@@ -122,7 +122,7 @@ var pokemon = 'pikachu'
 
 switch (pokemon) {
    case 'pikachu': alert('Wow, wymiatasz :)'); break;
-   case 'bulbasaur': alert('A wiesz, że to trawiasty pokemon!'; break;
+   case 'bulbasaur': alert('A wiesz, że to trawiasty pokemon!'); break;
    default: alert('Nie znam tego pokemona :)');
 }
 
