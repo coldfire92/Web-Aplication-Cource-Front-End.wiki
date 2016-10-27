@@ -21,8 +21,7 @@
 * Napisz funkcję która zwraca liczbę większą (przekazujemy do funkcji dwie liczby)
 * Napisz funkcję wrozkaJanina, która przyjmuje 4 elementy (iloscDzieci, imiePartnera, lokalizacja, zawod). Zwraca zdanie 'Będziesz pracował w X jako Y, poślubisz Z i będziesz miał(a) W dzieci'.
 * Napisz funkcję zwracającą zdanie 'Masz X lat'. Przyjmuje ona dwa argumenty, aktualny rok oraz rok urodzenia.
-  * zmień funkcję tak, aby nie podawać aktualnego roku
-  * napisz pętle, która wywoła funkcję 10 razy z wylosowaną datą urodzenia z przedziału (1940,2000)
+  * napisz pętle, która wywoła funkcję 15 razy odpowiednio dla roku urodzenia (1900,1905,1910...)
 * Stwórz tablice, wypełnij ją losowymi liczbami (pozwól użytkownikowi wpisać ilość losowanych liczb, oraz przedział w jakich będziesz losować). Wyświetl tablicę w konsoli przy użyciu pętli for oraz metody forEach().
 * Dodaj losową liczbę na początek i na koniec uprzednio zdefiniowanej tablicy.
 * Stwórz drugą tablicę 30 elementową. Wypełnij ją liczbami, każdy kolejny element jest o 10 większy od poprzedniego (zaczynając od 0).
